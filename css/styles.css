@@ -1,4 +1,4 @@
-:root { 
+:root {
     --primaryaccent: #13598B;
     --lightaccent: #13598B80;
     --brightaccent: #F9F235;
@@ -61,12 +61,13 @@ nav ul {
 }
 
 main p {
- font-size: 1.1rem;
+    font-size: 1.1rem;
 }
 
 main h2 {
-font-size: 1.8rem;
+    font-size: 1.8rem;
 }
+
 /* Hero med rubrik och brödsmulor */
 
 #herocontainer {
@@ -126,13 +127,13 @@ font-size: 1.8rem;
 }
 
 .infoblock {
-   margin-left: 40px;
+    margin-left: 40px;
     display: flex;
     flex-direction: column;
 }
 
 #top-infoblock {
-     margin-top: 20px;
+    margin-top: 20px;
 }
 
 .iconblock {
@@ -310,10 +311,10 @@ picture {
 /* Citat med bild */
 
 #quote-box {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 
 #Marie-bild {
     width: 100%;
@@ -327,9 +328,9 @@ picture {
 }
 
 #quote-div blockquote {
-margin: 5px 30px 0px;
-align-self: center;
-text-align: center;
+    margin: 5px 30px 0px;
+    align-self: center;
+    text-align: center;
 }
 
 #quote-header {
@@ -370,7 +371,7 @@ text-align: center;
 footer {
     border-top: solid gray 0.5px;
     background-color: white;
-   padding: 20px;
+    padding: 20px;
 }
 
 footer h2 {
@@ -410,7 +411,7 @@ footer p {
         padding-right: 60px;
     }
 
-/* Klumpar ihop gul infolåda med blå artikel i toppen */
+    /* Klumpar ihop gul infolåda med blå artikel i toppen */
 
     #exam-container {
         display: flex;
@@ -452,7 +453,7 @@ footer p {
         line-height: 1.5;
     }
 
-/* Fäster bredden på citatbilden */
+    /* Fäster bredden på citatbilden */
 
     #quote-box picture {
         max-width: 450px;
@@ -462,41 +463,49 @@ footer p {
         max-width: 450px;
     }
 
-#after-edu-box {
-    margin-left: 20%;
-    margin-right: 20%;
-}
+    #after-edu-box {
+        margin-left: 20%;
+        margin-right: 20%;
+    }
 }
 
 @media (min-width: 800px) {
 
     /* Puttar ner ikonerna lite */
-nav {
-    align-self: end;
-    margin-bottom: 10px;
-}
+    nav {
+        align-self: end;
+        margin-bottom: 10px;
+    }
 
-#logotyp {
-    width: 40%;
-}
+    #logotyp {
+        width: 40%;
+    }
 
-#search-area {
-    align-self: end;
-}
+    #search-area {
+        align-self: end;
+    }
 
-/* Flyttar på lådan med rubrik i herobilden */
-#infoheader {
-    left: 300px;
-    padding: 20px 50px;
-}
+    /* Flyttar på lådan med rubrik i herobilden */
+    #infoheader {
+        left: 300px;
+        padding: 20px 50px;
+    }
 
-.light {
-    margin-left: 20%;
-    margin-right: 20%;
-}
+    .infobox-header {
+        font-size: 1.6rem;
+    }
 
-/* Stylar två klumpade element så det ser bättre ut */
-#webcontainer {
+    .infobox-text {
+        font-size: 1rem;
+    }
+
+    .light {
+        margin-left: 20%;
+        margin-right: 20%;
+    }
+
+    /* Stylar två klumpade element så det ser bättre ut */
+    #webcontainer {
         display: grid;
         grid-template-columns: 1fr 1fr;
         background-color: var(--primaryaccent);
@@ -509,29 +518,29 @@ nav {
         margin-left: 20px;
     }
 
-#container-wide {
-    display: flex;
-    flex-direction: row-reverse;
-}
+    #container-wide {
+        display: flex;
+        flex-direction: row-reverse;
+    }
 
-#exam-container {
-    background-color: var(--brightaccent);
-}
+    #exam-container {
+        background-color: var(--brightaccent);
+    }
 
-#exam-infobox {
-    margin: 0 auto;
-    border-radius: 0;
-    padding: 30px 50px 30px;
-}
+    #exam-infobox {
+        margin: 0 auto;
+        border-radius: 0;
+        padding: 30px 50px 30px;
+    }
 
 }
 
 @media (min-width: 1000px) {
-    
+
     #quote-container blockquote {
         margin-top: 60px;
     }
-    
+
     #quote {
         padding: 30px;
         margin-right: 5%;
@@ -543,74 +552,82 @@ nav {
         margin-left: 15%;
     }
 
-/* Håller radlängderna korta */
-.light {
-    margin-left: 25%;
-    margin-right: 25%;
-}
+    .infobox-header {
+        font-size: 1.8rem;
+    }
+
+    .infobox-text {
+        font-size: 1.2rem;
+    }
+
+    /* Håller radlängderna korta */
+    .light {
+        margin-left: 25%;
+        margin-right: 25%;
+    }
 
     /* Ökar storleken på fonten */
 
-.light h2 {
-    font-size: 2.2rem;
-}
+    .light h2 {
+        font-size: 2.2rem;
+    }
 
-.light h3 {
-    font-size: 2rem;
-}
+    .light h3 {
+        font-size: 2rem;
+    }
 
-.light p {
-    font-size: 1.3rem;
-}
+    .light p {
+        font-size: 1.3rem;
+    }
 
-#programming-list li {
-    font-size: 1.3rem;
-}
+    #programming-list li {
+        font-size: 1.3rem;
+    }
 
-.dark h2 {
-    font-size: 2rem;
-}
+    .dark h2 {
+        font-size: 2rem;
+    }
 
-.dark h3 {
-    font-size: 2rem;
-}
+    .dark h3 {
+        font-size: 2rem;
+    }
 
-.dark p {
-    font-size: 1.3rem;
-}
+    .dark p {
+        font-size: 1.3rem;
+    }
 
-#exam-infobox p {
-    font-size: 1.3rem;
-}
+    #exam-infobox p {
+        font-size: 1.3rem;
+    }
 
-#quote-header {
-font-size: 2rem;
-}
+    #quote-header {
+        font-size: 2rem;
+    }
 
-#cited {
-    font-size: 1.2rem;
-}
+    #cited {
+        font-size: 1.2rem;
+    }
 
-#after-edu-container {
-    display: flex;
-    justify-content: center;
-}
+    #after-edu-container {
+        display: flex;
+        justify-content: center;
+    }
 
-#after-edu-box {
-    margin-right: 20%;
-    margin-left: 20%;
-    max-width: 600px;
-}
+    #after-edu-box {
+        margin-right: 20%;
+        margin-left: 20%;
+        max-width: 600px;
+    }
 
-#after-edu-box h2 {
-    font-size: 2rem;
-}
+    #after-edu-box h2 {
+        font-size: 2rem;
+    }
 
-#after-edu-box p {
-    font-size: 1.3rem;
-}
+    #after-edu-box p {
+        font-size: 1.3rem;
+    }
 
-/* lägger en section i mitten */
+    /* lägger en section i mitten */
     .light {
         margin-left: 20%;
         margin-right: 20%;
@@ -623,11 +640,12 @@ font-size: 2rem;
         justify-content: center;
     }
 
-.infobox-header {
-    padding-right: 30px;
-}
+    .infobox-header {
+        padding-right: 30px;
+    }
+
     #exam-container {
-        margin-right: 15%; 
+        margin-right: 15%;
         background-color: white;
     }
 
@@ -645,126 +663,127 @@ font-size: 2rem;
     #first-dark h2 {
         padding: 30px 10px 0px;
     }
+
     #first-dark p {
         padding: 0 10px;
     }
 
-#webcontainer {
-    background-color: var(--lightaccent);
-}
+    #webcontainer {
+        background-color: var(--lightaccent);
+    }
 
-#picture-container {
-    align-self: center;
-    margin: 0;
-}
+    #picture-container {
+        align-self: center;
+        margin: 0;
+    }
 
-#after-edu-box {
-  margin-left: 25%;
-  margin-right: 25%;
-}
+    #after-edu-box {
+        margin-left: 25%;
+        margin-right: 25%;
+    }
 }
 
 @media (min-width: 1200px) {
- /* minskar respektive ökar storlek på elementen i headern */
+
+    /* minskar respektive ökar storlek på elementen i headern */
     .link-area {
         padding: 0px 25px;
     }
 
     .link-area p {
-font-size: 1.4rem;
+        font-size: 1.4rem;
     }
 
-#logotyp {
-    width: 30%;
-}
+    #logotyp {
+        width: 30%;
+    }
 
-#search-area p {
-    font-size: 1.4rem;
-}
+    #search-area p {
+        font-size: 1.4rem;
+    }
 
-/* eftersom bilden är för liten för att vara header vid stor skärm */
+    /* eftersom bilden är för liten för att vara header vid stor skärm */
 
-#herocontainer {
-    background-color: var(--lightaccent);
-}
+    #herocontainer {
+        background-color: var(--lightaccent);
+    }
 
-#herocontainer picture {
-    display: flex;
-    justify-content: end;
-}
+    #herocontainer picture {
+        display: flex;
+        justify-content: end;
+    }
 
-#heroimg {
-    max-width: 1000px;
-}
+    #heroimg {
+        max-width: 1000px;
+    }
 
-#infoheader {
-    bottom: 30%;
-    left: 40px;
-    padding: 20px 40px;
-    font-size: 2.2rem;
-}
+    #infoheader {
+        bottom: 30%;
+        left: 40px;
+        padding: 20px 40px;
+        font-size: 2.2rem;
+    }
 
-/* Anpassar radlängderna */
-.light {
-    margin-left: 30%;
-    margin-right: 30%;
-}
+    /* Anpassar radlängderna */
+    .light {
+        margin-left: 30%;
+        margin-right: 30%;
+    }
 
-/* Positionerar för att passa stor skärm */
-#infobox-container {
-    justify-content: center;
-    gap: 50px;
-}
+    /* Positionerar för att passa stor skärm */
+    #infobox-container {
+        justify-content: center;
+        gap: 50px;
+    }
 
-#quote-container {
-    max-width: 600px;
-    margin-right: 50px;
-    margin-top: 60px;
-}
+    #quote-container {
+        max-width: 600px;
+        margin-right: 50px;
+        margin-top: 60px;
+    }
 
-#quote-container blockquote {
-    margin: 0;
-}
+    #quote-container blockquote {
+        margin: 0;
+    }
 
-#quote {
-    font-size: 2.3rem;
-}
+    #quote {
+        font-size: 2.3rem;
+    }
 
-#infobox {
-    max-width: 600px;
-}
+    #infobox {
+        max-width: 600px;
+    }
 
-#wide-screen {
-    display: flex;
-    justify-content: center;
-}
+    #wide-screen {
+        display: flex;
+        justify-content: center;
+    }
 
-#webcontainer {
-    background-color: var(--primaryaccent);
-    display: flex;
-    flex-direction: column;
-    border-radius: 10px;
-    max-width: 820px;
-}
+    #webcontainer {
+        background-color: var(--primaryaccent);
+        display: flex;
+        flex-direction: column;
+        border-radius: 10px;
+        max-width: 820px;
+    }
 
-.dark p {
-    padding: 0px 30px 0px;
-}
+    .dark p {
+        padding: 0px 30px 0px;
+    }
 
-.dark h2 {
-    padding: 30px 30px 0px;
-}
+    .dark h2 {
+        padding: 30px 30px 0px;
+    }
 
-.dark h3 {
-    padding: 30px 30px 0px;
-}
+    .dark h3 {
+        padding: 30px 30px 0px;
+    }
 
-#picture-container {
-    margin-top: 20px;
-}
+    #picture-container {
+        margin-top: 20px;
+    }
 
-#usability-section {
-    border-radius: 10px;
+    #usability-section {
+        border-radius: 10px;
+    }
 }
-}
-
