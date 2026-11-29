@@ -80,6 +80,7 @@ font-size: 1.8rem;
 }
 
 #infoheader {
+    font-weight: 600;
     font-size: 1.8rem;
     position: absolute;
     bottom: 30px;
@@ -109,6 +110,7 @@ font-size: 1.8rem;
     font-style: italic;
     font-weight: normal;
     text-align: center;
+    font-size: 2rem;
 }
 
 /* Ingressen med första infon */
@@ -119,6 +121,7 @@ font-size: 1.8rem;
     display: flex;
     flex-direction: column;
     border-radius: 10px;
+    padding-top: 10px;
     padding-bottom: 30px;
 }
 
@@ -136,19 +139,17 @@ font-size: 1.8rem;
     display: flex;
     align-items: center;
     gap: 10px;
+    padding-top: 10px;
 }
 
-.iconblock h2 {
-    font-weight: 400;
-    margin-bottom: 5px;
+.infobox-header {
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin: 0;
 }
 
-.info-icon {
-    margin-top: 15px;
-}
-
-.infoblock p {
-    margin: 0px 0px 10px 10px;
+.infobox-text {
+    margin: 5px 0px 15px 10px;
 }
 
 #applyarea {
@@ -166,25 +167,25 @@ font-size: 1.8rem;
 
 /* Standard css för artiklarna med vit bakgrund och svart text */
 
-.info-article {
+.info-section {
     margin-top: 30px;
     margin-bottom: 30px;
     margin-left: 15%;
     margin-right: 15%;
 }
 
-.info-article h1 {
+.info-section h1 {
     margin-bottom: 0;
     padding-top: 30px;
     padding-bottom: 0;
     font-size: 2.1rem;
 }
 
-.info-article p {
+.info-section p {
     margin-top: 5px;
 }
 
-.info-article h2 {
+.info-section h2 {
     margin-bottom: 0;
 }
 
@@ -206,19 +207,19 @@ font-size: 1.8rem;
 
 /* Standard css för mörka artiklar med vit text */
 
-.dark-article {
+.dark-section {
     background-color: var(--primaryaccent);
     color: white;
 }
 
-.dark-article h2 {
+.dark-section h2 {
     padding: 30px 50px 0px;
     margin-bottom: 0;
     margin-top: 0;
     margin-left: 5%;
 }
 
-.dark-article p {
+.dark-section p {
     margin-top: 5px;
     padding: 0px 50px 0px;
     font-weight: 300;
@@ -239,9 +240,8 @@ font-size: 1.8rem;
 /* UL som tar upp olika programmeringsspråk */
 
 #programming-list {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    margin: 0px 50px 10px 20px;
+    column-count: 2;
+    padding-bottom: 10px;
 }
 
 #programming-list ul {
@@ -310,7 +310,7 @@ picture {
     flex-direction: column;
 }
 
-#quote-div h3 {
+#quote-header {
     font-weight: 600;
     font-style: italic;
     font-size: 1.6rem;
@@ -418,7 +418,13 @@ footer p {
         margin: 60px 20px 0px;
     }
 
+#quote-container {
+    justify-self: center;
+}
+
     #quote {
+        font-size: 1.5rem;
+        justify-self: center;
         margin: 0;
         line-height: 1.5;
     }
@@ -461,7 +467,7 @@ nav {
     padding: 20px 50px;
 }
 
-.info-article {
+.info-section {
     margin-left: 20%;
     margin-right: 20%;
 }
@@ -499,7 +505,7 @@ nav {
 
 @media (min-width: 1000px) {
     #quote {
-        padding: 60px; 
+        padding: 60px;
         margin-right: 5%;
     }
 
@@ -509,32 +515,32 @@ nav {
     }
 
 /* Håller radlängderna korta */
-.info-article {
+.info-section {
     margin-left: 25%;
     margin-right: 25%;
 }
 
     /* Ökar storleken på fonten */
-.info-article h1 {
+.info-section h2 {
     font-size: 2.4rem;
 }
 
-.info-article h2 {
+.info-section h2 {
     font-size: 2.2rem;
 }
 
-.info-article p {
+.info-section p {
     font-size: 1.3rem;
 }
 
 #programming-list li {
     font-size: 1.3rem;
 }
-.dark-article h2 {
+.dark-section h2 {
     font-size: 2rem;
 }
 
-.dark-article p {
+.dark-section p {
     font-size: 1.3rem;
 }
 
@@ -542,7 +548,7 @@ nav {
     font-size: 1.3rem;
 }
 
-#quote-div h3 {
+#quote-header {
 font-size: 2.1rem;
 }
 
@@ -569,8 +575,8 @@ font-size: 2.1rem;
     font-size: 1.3rem;
 }
 
-/* lägger en artikel i mitten */
-    .info-article {
+/* lägger en section i mitten */
+    .info-section {
         margin-left: 20%;
         margin-right: 20%;
     }
@@ -582,7 +588,7 @@ font-size: 2.1rem;
         justify-content: center;
     }
 
-#infobox h2 {
+.infobox-header {
     padding-right: 30px;
 }
     #exam-container {
@@ -664,7 +670,7 @@ font-size: 1.4rem;
 }
 
 /* Anpassar radlängderna */
-.info-article {
+.info-section {
     margin-left: 30%;
     margin-right: 30%;
 }
@@ -702,11 +708,11 @@ font-size: 1.4rem;
     max-width: 820px;
 }
 
-.dark-article p {
+.dark-section p {
     padding: 0px 30px 0px;
 }
 
-.dark-article h2 {
+.dark-section h2 {
     padding: 30px 30px 0px;
 }
 
@@ -714,7 +720,7 @@ font-size: 1.4rem;
     margin-top: 20px;
 }
 
-#usability-article {
+#usability-section {
     border-radius: 10px;
 }
 }
