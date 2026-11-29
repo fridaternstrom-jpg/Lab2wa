@@ -62,7 +62,7 @@
         <blockquote><p id="quote">"Branchen bedöms växa med 20 procent närmsta åren och behovet av webbutvecklare är stort."</p></blockquote>
 </div>
 
-        <section id="infobox">
+        <div id="infobox">
             <div class="infoblock" id="top-infoblock">
                 <!-- Indelningar för att få ikonerna att ligga rätt -->
                 <div class="iconblock">
@@ -92,11 +92,13 @@
             <div id="applyarea">
                 <a id="applyhere">Ansök till programmet</a>
             </div>
-        </section>
+        </div>
     </div>
 
     <!-- Här börjar själva texten -->
-    <section class="info-section">
+    <section> 
+        <!-- Sektion för första infon - mest relevant. Grundinfo + vad man faktiskt blir + hur mycket man behövs -->
+        <div class="light">
         <h1>Webbutveckling, <wbr>120&nbsp;hp</h1> <!-- Här har en radbrytning vid behov lagts till, med ett fast mellanslag som inte får brytas -->
         <p>Webbutveckling är en het bransch som fortsätter att växa. Med Mittuniversitetets utbildning
             <strong>Webbutveckling</strong> i bagaget har du på bara två år lagt grunden för en framgångsrik framtid.
@@ -107,7 +109,7 @@
             webbutveckling med moderna hjälpmedel och språk.</p>
         <p class="cursive-p"> På kort tid förbereds du för att arbeta med webbutveckling i ditt yrke. </p>
         <p>Utbildningen ges på distans.</p>
-        </section>
+        </div>
 
     <!-- Behållare för bredare skärm, för att innehållet ska vara responsivt -->
     <div id="container-wide">
@@ -119,7 +121,7 @@
             </div>
         </div>
 
-        <section class="dark-section" id="first-dark">
+        <div class="dark" id="first-dark">
             <h2>Efterfrågan</h2>
             <p>E-handeln i Sverige växer som aldrig förr och framtidstron är stark bland både e-handelsföretagen och
                 dess konsumenter. Framgångsrika webbplatser
@@ -127,18 +129,19 @@
            
             <p id="last-dark-p">Det är viktigt att ta hänsyn till hur gränssnittet mellan användaren av en e-tjänst och tekniken som får
                 den att fungera ska utformas. </p>
-            </section>
     </div>
+</section>
 
-    <section class="info-section">
-        <h2>Om utbildningen</h2>
-        <p>Utbildningen är skräddarsydd för att ge dig alla <strong>verktyg</strong> som krävs för att arbeta med
+    <section> <!-- Sektion om mer specifik information om utbildningen -->
+         <div class="light">
+         <h2>Om utbildningen</h2>
+         <p id="info-p">Utbildningen är skräddarsydd för att ge dig alla <strong>verktyg</strong> som krävs för att arbeta med
             webbutveckling. Du kommer att lära dig teknikerna bakom de nya trenderna med att skapa webbplatser som har
             <strong>användargenererat</strong> innehåll, exempelvis Wikipedia.</p>
         <p>Du får på kort tid kunskaper och lär dig arbeta med <strong>moderna ramverk</strong> och plattformar för
             utveckling och användande samt programmeringsspråken:</p>
 
-<!-- Lista uppdelad i två för snyggare layout -->
+<!-- Lista uppdelad med css i två kolumner två för snyggare layout -->
         <div id="programming-list">
             <ul>
                 <li>HTML</li>
@@ -152,7 +155,7 @@
         </div>
         <p>Du får också skapa och konsumera <strong>webbtjänster</strong> samt lära dig att utveckla med webbaserade
             innehållssystem (CMS).</p>
-        </section>
+        </div>
 
     <!-- Behållare för användning vid bredare skärm -->
      <div id="wide-screen">
@@ -171,8 +174,8 @@ images/img001-small-600.webp 600w" type="image/webp" sizes="100vw">
                 alt="två personer som ler med datorer framför sig">
         </picture></div>
 
-        <section class="dark-section" id="usability-section">
-            <h2>Webbanvändbarhet</h2>
+        <div class="dark" id="usability-section">
+            <h3>Webbanvändbarhet</h3>
             <p>Under utbildningen får du lära dig viktiga delar inom webbanvändbarhet som stöd till den gedigna <span
                     class="bold-text">teknikkunskap</span> du får för att utveckla och administrera framtidens
                 webbplatser och funktionalitet.
@@ -185,11 +188,11 @@ images/img001-small-600.webp 600w" type="image/webp" sizes="100vw">
             <p id="dark-p-last">
                 En trend är också att fler kombinerar och integrerar flera olika former av teknik och funktionalitet på
                 webbplatsen.</p>
-            </section>
+            </div>
     </div></div>
 
-    <section class="info-section" id="distance-header">
-        <h2>Distansutbildning</h2>
+    <div class="light" id="distance-header">
+        <h3>Distansutbildning</h3>
         <p>Utbildningen ges helt på distans <strong>utan planerade sammankomster</strong> på campus. Studietakten är på
             heltid så du måste räkna med att lägga ned minst <strong>40 timmar</strong> i veckan på dina studier.
         </p>
@@ -197,20 +200,20 @@ images/img001-small-600.webp 600w" type="image/webp" sizes="100vw">
             Föreläsningarna som du tar del av sker på dagtid, men det finns även möjlighet att se inspelade
             föreläsningar i efterhand.
         </p>
-    </section>
+    </div>
 
-    <section class="info-section">
-        <h2>Projektkurser</h2>
+    <div class="light">
+        <h3>Projektkurser</h3>
         <p>Flera av kurserna i utbildningen är projektkurser där du kommer att ingå i en grupp studenter med skilda
             kunskaper i <strong>modellering</strong> och <strong>implementering</strong>.
         </p>
         <p>
             Dessa projekt lär dig att använda dina egna färdigheter och att kommunicera effektivt med de andra i
             utvecklingsarbetet, kunskaper som <strong>efterfrågas av arbetsgivarna</strong>.</p>
-        </section>
+        </div></section>
 
     <!-- Box med bild och citat -->
-    <div id="quote-box">
+    <aside id="quote-box">
         <picture>
             <source srcset="images/marie-small-400.webp 400w,
 images/marie-small-600.webp 600w,
@@ -222,15 +225,17 @@ images/marie-1000.webp 1000w" type="image/webp" sizes="(min-width: 600px) 40vw, 
                 alt="Porträtt på Marie Francesca Michi">
         </picture>
         <div id="quote-div">
-            <blockquote><p id="quote-header">"Webbutveckling är den perfekta balansen mellan logik och kreativitet"</p></blockquote>
-            <p>- Marie Francesca Michi</p>
+            <blockquote>
+                <p id="quote-header">"Webbutveckling är den perfekta balansen mellan logik och kreativitet"</p>
+            </blockquote>
+            <p id="cited">- Marie Francesca Michi</p>
         </div>
-    </div>
+    </aside>
 
-
+<section> <!-- Efter utbildning -->
     <!-- Gul infobox i slutet av sidan -->
      <div id="after-edu-container">
-    <section id="after-edu-box">
+    <div id="after-edu-box">
         <i class="fa-solid fa-briefcase fa-2xl"></i>
         <h2>Efter utbildningen</h2>
         <p>Det är stor efterfrågan på <strong>webb&shy;utvecklare</strong> och <strong>webb&shy;designers</strong>.
@@ -239,7 +244,7 @@ images/marie-1000.webp 1000w" type="image/webp" sizes="(min-width: 600px) 40vw, 
         </p>
         <p class="cursive-p">
             Denna utbildning ger dig de kunskaper som marknaden vill ha.</p>
-    </section></div>
+        </div></div></section>
 
 </main>
 
